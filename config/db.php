@@ -1,7 +1,7 @@
 <?php
 // ============================================================
 // config/db.php — Database connection configuration
-// Author: Surojit Singha
+// Author: Ankita Shaw
 // ============================================================
 
 define('DB_HOST', 'localhost');
