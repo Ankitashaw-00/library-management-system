@@ -1,5 +1,5 @@
 // js/script.js — LibraryMS Client-side Scripts
-// Author: Surojit Singha
+// Author: Ankita Shaw
 
 document.addEventListener('DOMContentLoaded', function () {
 
